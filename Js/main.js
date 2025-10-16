@@ -110,8 +110,8 @@ function getQueryParams() {
   return params;
 }
 
-let para = "El amor de mi vida SOFI"; // valor por defecto
-let mensaje = `Te amo mi princesa sofi, pude sentir lo que es el amor sincero contigo, amarte es una experiencia extraordinaria, cuando mis ojos te vieron no solo te vieron sino al amor conocieron, para decirte cosas bonitas siempre aqui estare, yo siempre pienso en ti todo el dia y cuando estas conmigo me siento en paz con todo el mundo y se que nunca le pedire nada mas a dios en esta vida, mientras estes en mi vida tengo todo lo que quise y lo unico que quiero es pasar el resto de mi vida contigo, hacerte felis como tu me haces felis, aunque tu sepas todo lo mucho que te pienso, a cada momento veo tu silueta junto al mio, se que el tiempo nos aleja pero igual estamos juntos, te bajo la luna y las estrelas, te dije q te amaba enfrente de ellas, perdon si no te lo digo en persona pero al estar al lado tuyo me pongo nervioso por tener a la mujer mas hermosa del universo, te puedo decir que eres lo mas bonito que e visto en toda mi vida pero esas palabras se quedan cortas con tu bellesa mi princesa hermosa. `;
+let para = "El amor de mi vida rebe"; // valor por defecto
+let mensaje = `Te amo mi princesa rebe, pude sentir lo que es el amor sincero contigo, amarte es una experiencia extraordinaria, cuando mis ojos te vieron no solo te vieron sino al amor conocieron, para decirte cosas bonitas siempre aqui estare, yo siempre pienso en ti todo el dia y cuando estas conmigo me siento en paz con todo el mundo y se que nunca le pedire nada mas a dios en esta vida, mientras estes en mi vida tengo todo lo que quise y lo unico que quiero es pasar el resto de mi vida contigo, hacerte felis como tu me haces felis, aunque tu sepas todo lo mucho que te pienso, a cada momento veo tu silueta junto al mio, se que el tiempo nos aleja pero igual estamos juntos, te bajo la luna y las estrelas, te dije q te amaba enfrente de ellas, perdon si no te lo digo en persona pero al estar al lado tuyo me pongo nervioso por tener a la mujer mas hermosa del universo, te puedo decir que eres lo mas bonito que e visto en toda mi vida pero esas palabras se quedan cortas con tu bellesa mi princesa hermosa. `;
 
 let mostrarMensaje = false;
 let mensajeAnim = {
@@ -120,7 +120,7 @@ let mensajeAnim = {
   timer: null,
   velocidad: 70 // ms por letra (antes 28)
 };
-let loadingText = "Para ti Sofi"; // valor por defecto para loading
+let loadingText = "Para ti rebe"; // valor por defecto para loading
 
 // --- Papel 3D DOM y animación ---
 const papel3d = document.getElementById('papel3d');
@@ -765,7 +765,7 @@ window.addEventListener('DOMContentLoaded', () => {
   if (params.loading) {
     loadingText = params.loading;
   } else {
-    loadingText = "Para ti Sofi";
+    loadingText = "Para ti rebe";
   }
 
   setCarta3D(0);
